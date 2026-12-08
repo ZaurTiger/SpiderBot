@@ -1,0 +1,18 @@
+# secrets and local config
+secrets.h
+*.env
+.env
+*.key
+*.pem
+# build output
+build/
+.pio/
+*.bin
+*.elf
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+# terraform (not used, but never commit state)
+terraform.tfstate*
+.terraform/
