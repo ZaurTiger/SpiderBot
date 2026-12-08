@@ -1,0 +1,9 @@
+SpiderRobot
+This project is a derivative work based on Sesame Robot by Dorian Todd
+https://github.com/dorianborian/sesame-robot  (licensed under Apache-2.0).
+
+Modifications made by the SpiderRobot team:
+- motion frames adapted to a different leg geometry and SG92R servos (angle-to-pulse conversion, calibration, travel limits);
+- PCA9685 servo driver instead of direct PWM;
+- new web interface, MJPEG video from ESP32-CAM and automatic camera discovery;
+- phase-based gait (V7-V12), STOP / PWM OFF, 7-servo mode (faulty channel CH1 disabled).
